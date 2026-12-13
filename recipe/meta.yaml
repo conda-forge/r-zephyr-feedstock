@@ -3,7 +3,7 @@
 
 package:
   name: r-zephyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8650e27b4fb94eadc60df9a9287e8052f1812167a158e8d1c157bb077cbe07dc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
